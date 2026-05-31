@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # V Restaurant
 
 Website đặt bàn và quản lý nhà hàng, gồm giao diện khách hàng và trang quản trị admin.
@@ -248,3 +249,6 @@ Nếu build thành công, frontend không có lỗi cú pháp nghiêm trọng.
 ## Tóm Tắt Thuyết Trình
 
 V Restaurant là hệ thống đặt bàn và quản lý nhà hàng. Frontend dùng React + Vite để xây dựng giao diện khách hàng và admin. Backend dùng Node.js + Express để cung cấp API, kết nối MySQL bằng mysql2. Hệ thống dùng JWT để xác thực, bcryptjs để mã hóa mật khẩu và Socket.IO để xử lý realtime như chat và thông báo xác nhận đặt bàn. Database được quản lý và import bằng MySQL Workbench thông qua file `database/restaurant.sql`.
+=======
+# cuoikilaptrinh
+>>>>>>> bec779865440adeb371df5d2858d1351e531e623
